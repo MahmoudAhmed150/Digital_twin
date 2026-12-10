@@ -1,6 +1,6 @@
 # Digital Twin – Team Mind Shift
 
-## 🔗 Live demo: https://mahmoudahmed150.github.io/digital_twin/
+## 🔗 Live demo: https://mahmoudahmed150.github.io/Digital_twin/
 
 AI platform that matches young people with intellectual disabilities (starting with Down syndrome)
 to jobs that fit them, then keeps the match alive after hiring.
