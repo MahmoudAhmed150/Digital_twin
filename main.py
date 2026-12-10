@@ -5,6 +5,7 @@ from typing import Optional
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Depends
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from sqlalchemy import create_engine, Column, Integer, String, Float, Boolean, DateTime, ForeignKey
@@ -161,6 +162,8 @@ def evaluate_match_and_playbook(candidate: CandidateProfile, workplace: Workplac
     }
 
 # ==================== FRONTEND STATIC ROUTES ====================
+
+app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
 @app.get("/")
 def serve_ui():
